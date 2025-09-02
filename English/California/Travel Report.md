@@ -26,7 +26,7 @@ describe, what you did/visited in a paragraph\
 
 ## Introduction
 
-I've traveled to *California, the golden state* about a month ago. I got back two weeks ago by the wonderful traveling method called *airplane*. I had a lot of fun and I wanted to visit my grandmother.
+I traveled to *California, the golden state*, about a month ago. I got back two weeks ago by the wonderful traveling method called *airplane*. I had a lot of fun and I wanted to visit my grandmother.
 
 ## Body
 
